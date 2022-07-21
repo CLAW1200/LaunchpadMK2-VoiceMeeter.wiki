@@ -17,3 +17,4 @@ Here I explain how to set up the soundboard for voicemeeter macros.
 **Live Audio effects with VSTs**
 
 Want to use more than just Voicemeeter's (kind of trash) reverb and delay? Here I will explain how to use any VST in your signal chain!
+For this I will be using [Cantabile 3](https://www.cantabilesoftware.com/) as a lightweight VST host, however you can use anything else with that functionality as the priceable is the same.
