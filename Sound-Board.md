@@ -1,4 +1,4 @@
-Sound Board 
+Sound Board and Live Audio effects with VSTs
 =
 - Press the ***User Switch Button*** (Mixer)
 
