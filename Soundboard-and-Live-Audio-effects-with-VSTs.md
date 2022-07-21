@@ -32,3 +32,5 @@ For this I will be using [Cantabile 3](https://www.cantabilesoftware.com/) as a 
 - For the second port, name it something like "fx" and set its left and right channels to **"In 2"**.
 
 - Now create a stereo input port and name it something like "Mic". Set its channels to **"In 1"**.
+
+- From here, connect "Mic" to both "fx" and "no-fx". Then insert your VSTs on the fx chain.
