@@ -1,1 +1,4 @@
-Welcome to the LaunchpadMK2-VoiceMeeter wiki!
+
+[**Setup Guide**](https://github.com/CLAW1200/LaunchpadMK2-VoiceMeeter/wiki/Setup-Guide)
+[**Important Notes**](https://github.com/CLAW1200/LaunchpadMK2-VoiceMeeter/wiki/Setup-Guide)
+==
