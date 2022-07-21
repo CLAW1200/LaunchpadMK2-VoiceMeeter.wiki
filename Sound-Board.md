@@ -1,0 +1,12 @@
+Sound Board 
+=
+- Press the ***User Switch Button*** (Mixer)
+
+    The bottom row of buttons should turn white.
+
+- Open ***"User2.xml"*** in a text editor that can mass search and rename
+- Search for ***"%username%*** and replace it with your computer username
+
+    (I may make a script to do all this automatically soon)
+- Create a folder called ***"MacroSounds"*** in \Voicemeeter
+- Add up to 8 sounds for the 8 buttons. Each file must be in the format "sound x.mp3" where x is the button number 1-8
