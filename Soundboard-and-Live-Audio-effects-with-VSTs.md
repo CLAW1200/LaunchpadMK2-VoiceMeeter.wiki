@@ -21,5 +21,14 @@ For this I will be using [Cantabile 3](https://www.cantabilesoftware.com/) as a 
 
 - Open Cantabile. I have conveniently set the second "start app (<)" [button](https://raw.githubusercontent.com/CLAW1200/LaunchpadMK2-VoiceMeeter/main/Mk2-Macro-Layout.png) on the Launchpad to open it, so you can just press that instead if you like.
 
-- 
+- Pressing this button will also press the "Toggle In1/2" button, just to save us a step.
 
+- Go to ***"Tools"*** -> ***"Options"*** -> ***"Audio Engine"*** and set the audio driver to **"ASIO - Voicemeeter Potato Insert Virtual ASIO"**.
+
+- Then go to ***"Audio Ports"*** and create two **stereo output ports**.
+
+- For the first port, name it something like "no-fx" and set its left and right channels to **"In 1"**.
+
+- For the second port, name it something like "fx" and set its left and right channels to **"In 2"**.
+
+- Now create a stereo input port and name it something like "Mic". Set its channels to **"In 1"**.
